@@ -1,0 +1,16 @@
+.editorconfig
+.gitattributes
+.github
+.gitignore
+.gitlab-ci.yml
+.idea
+.pre-commit-config.yaml
+.readthedocs.yml
+.travis.yml
+.git
+.envs/
+venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+db.sqlite3

@@ -1,0 +1,3 @@
+POSTGRES_DB=restaurante_db
+POSTGRES_USER=restaurante_user
+POSTGRES_PASSWORD=restaurante_pass

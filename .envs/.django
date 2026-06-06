@@ -1,0 +1,9 @@
+DJANGO_DEBUG=1
+DJANGO_SECRET_KEY=django-insecure-cambia-esto
+DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1,backend,host.docker.internal
+
+DB_NAME=restaurante_db
+DB_USER=restaurante_user
+DB_PASSWORD=restaurante_pass
+DB_HOST=postgres
+DB_PORT=5432

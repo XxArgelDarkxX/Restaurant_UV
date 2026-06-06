@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: .
+    container_name: restaurante_backend
+    command: python manage.py runserver 0.0.0.0:8080
+    volumes:
+      - .:/app
+    ports:
+      - "8080:8080"
+    env_file:
+      - .envs/.django
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:16
+    container_name: restaurante_postgres
+    env_file:
+      - .envs/.postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgres_data:
